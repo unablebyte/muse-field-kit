@@ -1,0 +1,5 @@
+name: free_tier_offer_evaluation
+title: Evaluate free tier offers
+description: Judge a free tier, free VPS, credits or points offer against official terms, the real account panel and the user's existing machines before signup.
+category: Work and knowledge
+include_in_prompt: false

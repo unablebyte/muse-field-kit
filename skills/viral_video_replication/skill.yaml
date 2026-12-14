@@ -1,0 +1,5 @@
+name: "viral_video_replication"
+title: "Replicate a viral video or animate a reference image"
+description: "Replicate a viral short video or turn a still image into a video by measuring the reference with ffmpeg, reading grid coordinates, and writing physical prompt templates instead of abstract praise words. Use when the user sends a video or image to copy, animate, or make a beauty-account style clip."
+category: "Media"
+include_in_prompt: true

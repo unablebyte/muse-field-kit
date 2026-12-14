@@ -1,0 +1,5 @@
+name: approval_free_periodic_checks
+title: Design periodic checks that need no approval
+description: Set up a recurring status check that runs without asking the user to approve access on every run.
+category: Work and knowledge
+include_in_prompt: false

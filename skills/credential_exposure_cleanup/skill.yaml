@@ -1,0 +1,5 @@
+name: credential_exposure_cleanup
+title: Check credential exposure and set up a password manager
+description: Check email breach exposure with reputable sources, vet leak lookup tools for where identifiers go, and move reused passwords into a password manager with unique generated passwords.
+category: Privacy
+include_in_prompt: false

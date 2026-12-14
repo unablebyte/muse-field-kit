@@ -1,0 +1,5 @@
+name: sharp_portrait_images
+title: Generate sharp portrait images
+description: Generate or iterate portrait images that stay sharp and match the requested details, without repeated blurry retries.
+category: Media
+include_in_prompt: false

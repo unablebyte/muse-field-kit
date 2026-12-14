@@ -1,0 +1,5 @@
+name: opencode_openai_adapter
+title: Connect an OpenAI client to opencode
+description: Connect an OpenAI compatible client such as a chat bot to opencode through a small adapter when opencode has no chat completions endpoint.
+category: Work and knowledge
+include_in_prompt: false

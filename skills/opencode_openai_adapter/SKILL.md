@@ -1,5 +1,7 @@
 # Connect an OpenAI client to opencode
 
+> 中文版见 [SKILL.zh.md](SKILL.zh.md)。English version: this file.
+
 ## Check for a direct endpoint
 
 - Probe opencode for an OpenAI compatible chat completions endpoint before you build anything.

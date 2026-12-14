@@ -1,5 +1,7 @@
 # Check credential exposure and set up a password manager
 
+> 中文版见 [SKILL.zh.md](SKILL.zh.md)。English version: this file.
+
 ## Vet the lookup before sending anything
 
 - Check where a breach tool actually sends the identifier before recommending or using it. A tool described as local that calls a third party API with the email or username is not a local check, and a scanner that needs paid API keys is rarely worth installing for a one off self check.

@@ -1,5 +1,7 @@
 # Replicate a viral video or animate a reference image
 
+> 中文版见 [SKILL.zh.md](SKILL.zh.md)。English version: this file.
+
 Use this when the user sends a short video to copy, a still image to turn into a video, or asks for a beauty-account style clip. The method comes from a public X article by @LiEvancool (https://x.com/LiEvancool/status/2129942885785325971). Its 90 percent fidelity claim is the author's own report, not verified. Treat it as a workflow that raises the floor, not a guarantee.
 
 ## Measure first, write second

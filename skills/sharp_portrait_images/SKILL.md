@@ -1,5 +1,7 @@
 # Generate sharp portrait images
 
+> 中文版见 [SKILL.zh.md](SKILL.zh.md)。English version: this file.
+
 ## Set the framing before generating
 
 - State the sharpness tradeoff before the first generation when the user wants both a full body shot and a sharp face or fine clothing detail. A full body frame gives the face and small details few pixels, so enlarging them will look soft.

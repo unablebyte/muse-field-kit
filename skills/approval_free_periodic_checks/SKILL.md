@@ -1,5 +1,7 @@
 # Design periodic checks that need no approval
 
+> 中文版见 [SKILL.zh.md](SKILL.zh.md)。English version: this file.
+
 ## Pick the source of truth
 
 - Check the place where the state actually lives, such as the service hub, dashboard or account page. Treat an email or message about the state as a notification copy, not the source.

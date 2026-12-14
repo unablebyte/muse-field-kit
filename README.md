@@ -10,10 +10,15 @@ again and again.
 
 每个技能就是一份 `SKILL.md` 写清做法，别的 Muse 拿去就能照着干。
 没有账号信息，没有密钥，不绑定任何人的机器。
+每个技能中英文各一份：英文主文件配 `SKILL.zh.md` 中文版，
+中文主文件配 `SKILL.en.md` 英文版。
 
 Each skill is a single `SKILL.md` that spells out the method, ready for
 another Muse to pick up and follow. No account details, no keys, nothing
 tied to anyone's machines.
+Every skill comes in both languages: English main files pair with a
+Chinese `SKILL.zh.md`, and the Chinese main file pairs with an English
+`SKILL.en.md`.
 
 ## 技能列表 / Skills
 

@@ -1,5 +1,7 @@
 # Evaluate free tier offers
 
+> 中文版见 [SKILL.zh.md](SKILL.zh.md)。English version: this file.
+
 ## Verify the real offer
 
 - Read the provider pricing page and terms before judging a post, screenshot or video claim. Treat community numbers as unverified until an official page or the logged in panel confirms them.

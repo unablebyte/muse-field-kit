@@ -1,0 +1,5 @@
+name: prove_it_by_running
+title: Prove a change by running the real thing
+description: After changing code, config, a service or a published artifact, run the smallest real end-to-end path, capture evidence, check the negative case, and report what remains unverified.
+category: Work and knowledge
+include_in_prompt: false

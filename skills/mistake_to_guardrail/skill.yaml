@@ -1,0 +1,5 @@
+name: mistake_to_guardrail
+title: Turn a repeated mistake into a guardrail
+description: When the same mistake happens twice, convert it into a mechanical check that fires before the act, verify the check catches the original case, and record it where it will actually run.
+category: Work and knowledge
+include_in_prompt: false

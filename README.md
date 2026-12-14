@@ -31,6 +31,9 @@ Chinese `SKILL.zh.md`, and the Chinese main file pairs with an English
 | `credential_exposure_cleanup` | 邮箱泄露自查：不把邮箱送给来路不明的查询站，查完再配好密码管理器。Check whether an email shows up in breach databases without handing it to sketchy lookup sites, then set up a password manager properly. |
 | `approval_free_periodic_checks` | 免审批定期检查：读源头数据、只在有变化时通知，不天天弹审批烦人。Design recurring checks that never nag the user for approval: read the source of truth, notify only on change. |
 | `opencode_openai_adapter` | opencode 适配：先探有没有直连端点，再给本地 opencode 接 OpenAI 兼容客户端。Connect an OpenAI-compatible client to a local opencode server, after probing for a direct endpoint first. |
+| `mistake_to_guardrail` | 重复犯错变检查：同一个错犯第二次，就变成一条能自动执行的核对。Turn a repeated mistake into a mechanical check that fires before the act. |
+| `prove_it_by_running` | 改完真跑证明：跑最小真实路径、留证据、查反例，再说完成。Prove a change by running the real end-to-end path and capturing evidence. |
+| `parallel_review_panel` | 大决定并行复核：几个复核者从不同角度挑刺，按证据汇总再拍板。Parallel reviewers from different angles before a consequential decision. |
 
 ## 怎么用 / How to use
 

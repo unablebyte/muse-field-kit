@@ -1,0 +1,5 @@
+name: parallel_review_panel
+title: Parallel review panel for big calls
+description: Before a consequential or hard-to-reverse decision, run parallel reviewers from different angles, rank findings by evidence, run the settling check, then decide.
+category: Work and knowledge
+include_in_prompt: false
